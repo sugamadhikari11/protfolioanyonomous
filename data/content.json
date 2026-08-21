@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "title": "Saroj Khanal — Trader",
+    "description": "Anonymous trader and business student. Markets, discipline, and quiet conviction."
+  },
+  "visibility": {
+    "showLanding": true,
+    "showAbout": true,
+    "showEdge": true,
+    "showCareer": true,
+    "showGallery": true,
+    "showContact": true,
+    "showFooter": true,
+    "showCharacter": true,
+    "showNav": true
+  },
+  "nav": {
+    "brand": "SK",
+    "about": "About",
+    "edge": "Edge",
+    "career": "Path",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "lock": {
+    "kicker": "Restricted desk",
+    "title": "Identity sealed.",
+    "copy": "Enter the public cipher for the portfolio, or the admin cipher for the desk console.",
+    "placeholder": "Enter cipher",
+    "hint": "Two keys · public desk · admin console",
+    "unlockLabel": "Unlock"
+  },
+  "landing": {
+    "kicker": "Anonymous desk",
+    "nameLine1": "SAROJ",
+    "nameLine2": "KHANAL",
+    "role": "TRADER",
+    "subtitle": "Business Student"
+  },
+  "about": {
+    "heading": "About",
+    "body": "Self-directed trader and business student. I study how capital moves — through firms, cycles, and human behavior — then put that lens on the chart. Quiet process. Loud results. Identity optional."
+  },
+  "edge": {
+    "titleLeft": "THE",
+    "titleAccent": "EDGE",
+    "cards": [
+      {
+        "title": "Risk first",
+        "body": "Position size and invalidation before any thesis gets airtime. Survival compounds."
+      },
+      {
+        "title": "Narrative + tape",
+        "body": "Business context meets price action. Stories without flow are noise."
+      },
+      {
+        "title": "Stay unreadable",
+        "body": "No flex screenshots. No guru feed. Just a clean journal and compounding habits."
+      }
+    ]
+  },
+  "career": {
+    "title": "Path &",
+    "titleAccent": "discipline",
+    "left": [
+      {
+        "title": "Markets",
+        "sub": "Self-directed"
+      },
+      {
+        "title": "Business",
+        "sub": "Student"
+      }
+    ],
+    "years": [
+      "NOW",
+      "2025",
+      "2024"
+    ],
+    "right": [
+      "Building a private process around risk, tape reading, and business fundamentals — without the public persona.",
+      "Formal study of markets, firms, and capital allocation while refining discretionary setups.",
+      "Started journaling trades and studying liquidity, narrative, and cycle behavior in silence."
+    ]
+  },
+  "gallery": {
+    "heading": "Desk",
+    "headingAccent": "gallery",
+    "categories": [
+      {
+        "id": "01",
+        "slug": "tape-journal",
+        "title": "Tape journal",
+        "tag": "Process",
+        "tools": "Risk notes · Session tags · R-multiples",
+        "blurb": "Private logs of setups, invalidation, and post-trade review — no public flex.",
+        "face": "journal",
+        "coverUrl": "https://lh3.googleusercontent.com/d/1hH2SLWNqWF1rjaZdWG_5Mgpr_TvjA4o9",
+        "images": [
+          {
+            "id": "1hH2SLWNqWF1rjaZdWG_5Mgpr_TvjA4o9",
+            "title": "Test",
+            "driveFileId": "1hH2SLWNqWF1rjaZdWG_5Mgpr_TvjA4o9",
+            "url": "https://lh3.googleusercontent.com/d/1hH2SLWNqWF1rjaZdWG_5Mgpr_TvjA4o9",
+            "uploadedAt": "2026-08-21T06:10:54.412Z"
+          }
+        ],
+        "driveFolderId": "1fUlwB6ZVHmDDyQa-eyuFO7YJ_qPD8DT7"
+      },
+      {
+        "id": "02",
+        "slug": "macro-lens",
+        "title": "Macro lens",
+        "tag": "Research",
+        "tools": "Cycles · Firms · Capital flows",
+        "blurb": "Business coursework meeting the chart: narrative, liquidity, and timing.",
+        "face": "macro",
+        "coverUrl": "",
+        "images": []
+      },
+      {
+        "id": "03",
+        "slug": "desk-edge",
+        "title": "Desk edge",
+        "tag": "Execution",
+        "tools": "Size · Invalidation · Silence",
+        "blurb": "Position first, thesis second. Survival compounds quieter than any feed.",
+        "face": "desk",
+        "coverUrl": "",
+        "images": []
+      },
+      {
+        "id": "04",
+        "slug": "liquidity-map",
+        "title": "Liquidity map",
+        "tag": "Structure",
+        "tools": "Levels · Stops · Session opens",
+        "blurb": "Where orders cluster, where they fail — mapping the board before the move.",
+        "face": "liquidity",
+        "coverUrl": "",
+        "images": []
+      },
+      {
+        "id": "05",
+        "slug": "playbook",
+        "title": "Playbook",
+        "tag": "Setups",
+        "tools": "A+ only · Defined risk · Repeatable",
+        "blurb": "A short list of high-conviction patterns. Everything else is noise.",
+        "face": "playbook",
+        "coverUrl": "",
+        "images": []
+      },
+      {
+        "id": "06",
+        "slug": "drawdown-drill",
+        "title": "Drawdown drill",
+        "tag": "Psychology",
+        "tools": "Rules · Cool-off · Size cut",
+        "blurb": "When the account bleeds, process tightens — not the ego.",
+        "face": "drawdown",
+        "coverUrl": "",
+        "images": []
+      },
+      {
+        "id": "07",
+        "slug": "firm-study",
+        "title": "Firm study",
+        "tag": "Business",
+        "tools": "Moats · Capital · Allocation",
+        "blurb": "How companies compound — then how that story hits the tape.",
+        "face": "firm",
+        "coverUrl": "",
+        "images": []
+      },
+      {
+        "id": "08",
+        "slug": "quiet-edge",
+        "title": "Quiet edge",
+        "tag": "Identity",
+        "tools": "No guru · No screenshots · Compound",
+        "blurb": "Stay unreadable. Let the equity curve speak in private.",
+        "face": "quiet",
+        "coverUrl": "",
+        "images": []
+      }
+    ],
+    "subheading": "Browse categories — open a folder for the full set.",
+    "toolsLabel": "Focus",
+    "viewAllLabel": "View all folders",
+    "indexEyebrow": "Folders",
+    "indexLede": "Open a category to view every image in that folder.",
+    "backToDesk": "← Desk",
+    "backToFolders": "← All folders",
+    "emptyFolder": "No images in this folder yet. Upload from the admin desk."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "heading": "Signal, not noise.",
+    "lede": "Collaborations, research chats, or quiet desk talk — leave a note. No hype required.",
+    "email": "hello@sarojkhanal.com",
+    "socials": [
+      {
+        "label": "X / Twitter",
+        "href": "https://x.com"
+      },
+      {
+        "label": "Telegram",
+        "href": "https://t.me"
+      }
+    ]
+  },
+  "footer": {
+    "name": "Saroj Khanal",
+    "tag": "Anonymous · Trader · Student"
+  }
+}
